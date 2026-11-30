@@ -10,6 +10,12 @@
     <img src="https://img.shields.io/badge/pythava1103@gmail.com-FF5263?style=flat-square&logo=gmail&logoColor=white"/>
   </a>
   <img src="https://img.shields.io/badge/Discord-pythava_-FF6B6B?style=flat-square&logo=discord&logoColor=white"/>
+  <a href="https://tryhackme.com/p/pythava">
+    <img src="https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=88CC14"/>
+  </a>
+  <a href="https://dreamhack.io/users/71376">
+    <img src="https://img.shields.io/badge/Dreamhack-111827?style=flat-square&logoColor=white"/>
+  </a>
 </p>
 
 <br>
